@@ -1,6 +1,6 @@
 import argparse
 from ingestion.nse_bhavcopy.config import BRONZE_PATH , SILVER_PATH
-from ingestion.nse_bhavcopy.downloader import download_bhavcopy, parse_cli_date
+from ingestion.nse_bhavcopy.downloader import download_bhavcopy , parse_cli_date
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="NSE BhavCopy  ingestion runner")
